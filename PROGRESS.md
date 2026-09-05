@@ -116,6 +116,12 @@ the ignored `service_worker` key, that warning is expected and correct.
 **Icons** are original (`icons/*.svg` → `npm run icons`). One source per size:
 the note is illegible below ~48px, so 16 and 32 keep only the ring and slash.
 
+**Testing on Chrome.** Branded Chrome refuses `--load-extension`. Use Chrome for
+Testing instead: `npx @puppeteer/browsers install chrome@stable`, then launch with
+`--load-extension` and `--remote-debugging-port`, and drive it over CDP. Note that
+Chrome 148+ exposes `globalThis.browser`, so the `api` shim resolves to `browser`
+there rather than `chrome`; both return promises, so nothing changes.
+
 **Unsigned installs.** Release and Beta Firefox ignore
 `xpinstall.signatures.required`. Only Developer Edition, Nightly and ESR honour
 it. For a permanent install without touching AMO, use Developer Edition.
