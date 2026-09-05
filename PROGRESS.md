@@ -87,11 +87,11 @@ their comments, naming, code organisation and design.
 ### Website, DONE except the last item
 - [x] ~~Build the site~~, `site/index.html` + `site/privacy.html`, matching the extension's design
 - [x] ~~Deploy it~~, live over HTTPS, HTTP redirects to HTTPS
-- [ ] Link to it from `filipvajgand.com`
+- [x] ~~Link to it from `filipvajgand.com`~~, added to Selected Independent Work, built and deployed
 
 ### Store submission
-- [ ] Chrome Web Store, **$5 one-time** developer registration
-- [ ] Firefox AMO, free
+- [ ] Chrome Web Store, **$5 one-time** developer registration. Copy ready in `store-assets/LISTING.md`
+- [ ] Firefox AMO, free. Copy ready in `store-assets/LISTING.md`
 - [ ] Edge Add-ons, free, accepts the Chrome package
 
 ---
