@@ -12,8 +12,8 @@ current work is making it independently ours so it can be published.
 
 | | |
 | --- | --- |
-| Repo | `FilipVajgand/slopstop` (**private**), clean history, no upstream commits |
-| Old repo | `FilipVajgand/ytm-ai-blocker-firefox`: dev history, keep private, do not publish |
+| Repo | `FilipVajgand/slopstop` (public since 2026-11-10), clean history, no upstream commits |
+| Old repo | `FilipVajgand/ytm-ai-blocker-firefox`: dev history. No longer under the account as of 2026-12-18 |
 | Extension name | Slopstop |
 | Add-on ID | `slopstop@filipvajgand` (not yet signed, still free to change) |
 | Version | 1.2.1 built, not yet uploaded. 1.1.1 is live on AMO and as the site's Chrome zip |
@@ -22,23 +22,15 @@ current work is making it independently ours so it can be published.
 
 ---
 
-## The blocker: upstream has no licence
+## Upstream licence: resolved by permission
 
-Upstream is [firemountainpeak-lang/YTM-AI-Artist-Song-Blocker](https://github.com/firemountainpeak-lang/YTM-AI-Artist-Song-Blocker)
-with **no LICENSE file** → all rights reserved by default. We cannot publish or
-distribute while their code is in ours.
+Upstream is [firemountainpeak-lang/YTM-AI-Artist-Song-Blocker](https://github.com/firemountainpeak-lang/YTM-AI-Artist-Song-Blocker).
+It still has **no LICENSE file**, which by default means all rights reserved.
 
-- Asked: [issue #4](https://github.com/firemountainpeak-lang/YTM-AI-Artist-Song-Blocker/issues/4), opened 2026-08-28, **no reply**
-- Author's last commit: 2026-01-26. But they replied to issue #3 on 2026-07-25, so they do read issues.
-- Decision: stop waiting, rewrite their code out.
-
-**Publishing to either store requires warranting you hold distribution rights**
-(Firefox Add-on Distribution Agreement §5(c); Chrome has an equivalent).
-
-Both preconditions are now met: the rewrite is done (3% left, all generic idiom)
-and `slopstop` has clean history. The remaining judgement call is whether to make
-the repo public, flip with
-`gh repo edit FilipVajgand/slopstop --visibility public --accept-visibility-change-consequences`.
+- Asked in [issue #4](https://github.com/firemountainpeak-lang/YTM-AI-Artist-Song-Blocker/issues/4) on 2026-08-28. No reply for three months, so we rewrote their code out instead of waiting.
+- **The author replied on 2026-12-01** with permission to do whatever we want with the code, and said not to wait for a licence file (one is on their to-do list). That comment is our written permission. Keep the link.
+- Nothing has to be undone. The rewrite stands (3% left, all generic idiom), Slopstop stays MIT, and the store warranty of distribution rights (Firefox Add-on Distribution Agreement §5(c), Chrome has an equivalent) is now covered twice over.
+- Upstream shipped v1.7 the same evening: the new player bar, the CennoxX list, an allow list, one skip per song, no re-click on an existing dislike. Slopstop already does all of that, so there is nothing to port.
 
 ---
 
